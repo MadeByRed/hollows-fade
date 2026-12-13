@@ -26,8 +26,8 @@ jobs:
         env:
           PAGES_HOST: ${{ steps.pages.outputs.host }}
         run: |
-          if [ "$PAGES_HOST" != fade.thehollows.uk ]; then
-            echo "::error::Set fade.thehollows.uk as the custom domain in Settings > Pages."
+          if [ "$PAGES_HOST" != fade.ravencrestlegacy.uk ]; then
+            echo "::error::Set fade.ravencrestlegacy.uk as the custom domain in Settings > Pages."
             exit 1
           fi
       - run: node tests/engine.test.mjs
