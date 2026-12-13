@@ -1,6 +1,6 @@
 const legacyCacheName = 'hollows-fade-v1';
 const cachePrefix = 'hollows-fade:' + self.registration.scope + ':';
-const cacheName = cachePrefix + 'v22';
+const cacheName = cachePrefix + 'v23';
 const shell = ['./', './index.html', './manifest.webmanifest', './app/style.css', './app/main.mjs',
   './app/engine.mjs', './app/worker.mjs', './app/zip.mjs', './app/export.mjs', './app/png.mjs', './app/favicon.ico', './app/icon-180.png',
   './app/fade-banner.webp', './app/hollows-master-crest.png', './app/upload-raven.webp', './app/icon-192.png', './app/icon-512.png', './app/icon-maskable.png'];

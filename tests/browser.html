@@ -313,7 +313,7 @@ try {
     }
   }
   const archive = await capture('zip');
-  assert(archive.filename === 'The Hollows - Fade Images.zip', 'ZIP filename');
+  assert(archive.filename === 'RavenCrest - Fade Images.zip', 'ZIP filename');
   async function unzipStored(blob) {
     const buffer = await blob.arrayBuffer();
     const zip = new DataView(buffer);
@@ -504,12 +504,12 @@ try {
   }
   await fetch('/disable-app-network', {method: 'POST'});
   await load();
-  assert(frame.contentDocument.title === 'The Hollows | Fade', 'offline reload');
+  assert(frame.contentDocument.title === 'RavenCrest | Fade', 'offline reload');
   assert(frame.contentWindow.navigator.serviceWorker.controller, 'offline controller');
   const registration = await frame.contentWindow.navigator.serviceWorker.ready;
   assert(registration.scope === scope, 'service worker scope');
   const cacheNames = await frame.contentWindow.caches.keys();
-  assert(cacheNames.includes('hollows-fade:' + scope + ':v22'), 'current release cache');
+  assert(cacheNames.includes('hollows-fade:' + scope + ':v23'), 'current release cache');
   const offlineDoc = frame.contentDocument;
   await wait(() => offlineDoc.querySelector('.banner-artwork').naturalWidth === 2172, 'offline banner artwork');
   await wait(() => offlineDoc.querySelector('.banner-crest').naturalWidth === 2172, 'offline master crest');

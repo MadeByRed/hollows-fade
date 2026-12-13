@@ -610,7 +610,7 @@ async function download(list, zip) {
     }
     const blob = zip ? await makeZip(entries, controller.signal, exportedAt) : entries[0].blob;
     controller.signal.throwIfAborted();
-    preparedExport = {blob, name: zip ? 'The Hollows - Fade Images.zip' : entries[0].name};
+    preparedExport = {blob, name: zip ? 'RavenCrest - Fade Images.zip' : entries[0].name};
     const summary = zip ? 'ZIP ready · ' + entries.length + ' PNGs · ' + blob.size.toLocaleString() + ' bytes' +
       (adjusted ? ' · ' + adjusted + ' with adjusted colour or dimensions' : '') : notes[0];
     const warning = missed
