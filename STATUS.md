@@ -3,7 +3,7 @@
 Fade v1.0.0 is public in `MadeByRed/hollows-fade` and deployed to GitHub Pages.
 The source code uses the MIT licence. The official logo, crest and branding
 artwork are reserved under BRANDING.md. The live site is
-`https://fade.thehollows.uk`. See RELEASE.md for the publication and DNS steps.
+`https://fade.ravencrestlegacy.uk`. See RELEASE.md for the publication and DNS steps.
 
 The final design, alpha-corrected branding, icon files, responsive editor and
 offline package are implemented. Salem owner acceptance and the automated,

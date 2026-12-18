@@ -18,5 +18,5 @@
 ## Public release
 
 The owner approved the final design and the MIT licence for application source
-code, with branding artwork excluded. Deploy v1.0.0 to `fade.thehollows.uk`
+code, with branding artwork excluded. Deploy v1.0.0 to `fade.ravencrestlegacy.uk`
 and complete hosted checks after the owner adds the DNS record.

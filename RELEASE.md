@@ -1,7 +1,7 @@
-# The Hollows | Fade v1.1.0
+# The RavenCrest Legacy | Fade v1.1.0
 
 Fade removes backgrounds locally in the browser and can work offline after
-the first visit. This release includes the approved Hollows artwork, sharper
+the first visit. This release includes the approved RavenCrest artwork, sharper
 image previews, and desktop layouts for maximised and half-screen windows.
 
 ## What changed
@@ -17,7 +17,7 @@ image previews, and desktop layouts for maximised and half-screen windows.
 ## Deployment and rollback
 
 Run the existing GitHub Pages workflow from `main`. It checks that Pages is
-configured for `fade.thehollows.uk` and deploys the application allowlist.
+configured for `fade.ravencrestlegacy.uk` and deploys the application allowlist.
 The release uses the existing host and DNS records.
 
 The pre-release baseline is commit `f43a49c32178db098f5a6e3e573ecf93836e4cf5`.
@@ -28,7 +28,7 @@ Keep the `v1.0.0` tag and the release history.
 
 ## v1.0.0 release record
 
-The initial public release is published as [v1.0.0](https://github.com/MadeByRed/hollows-fade/releases/tag/v1.0.0) and was deployed to [fade.thehollows.uk](https://fade.thehollows.uk/) on GitHub Pages. The app source code is licensed
+The initial public release is published as [v1.0.0](https://github.com/MadeByRed/hollows-fade/releases/tag/v1.0.0) and was deployed to [fade.ravencrestlegacy.uk](https://fade.ravencrestlegacy.uk/) on GitHub Pages. The app source code is licensed
 under MIT. The official artwork is reserved under [BRANDING.md](BRANDING.md).
 
 ## Release contents
@@ -43,7 +43,7 @@ under MIT. The official artwork is reserved under [BRANDING.md](BRANDING.md).
 
 The workflow runs manually from `main`, verifies the configured Pages host,
 runs the automated tests and deploys only the static asset allowlist. Configure
-the Pages source as GitHub Actions and the custom domain as `fade.thehollows.uk`
+the Pages source as GitHub Actions and the custom domain as `fade.ravencrestlegacy.uk`
 in the repository settings.
 
 The site owner adds this single record in Cloudflare.
